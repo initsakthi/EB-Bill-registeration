@@ -10,7 +10,7 @@ A full-stack web application to register and manage Electricity Board (EB) bill 
 - Responsive frontend UI
 
 ## 🛠️ Tech Stack
-- **Frontend:** Angular, HTML, CSS, TypeScript
+- **Frontend:** React, HTML, CSS, TypeScript
 - **Backend:** Node.js, Express.js
 - **Database:** SQL (MySQL)
 - **Tools:** VS Code, Git, Postman
