@@ -1,6 +1,6 @@
 # ⚡ EB Bill Registration System
 
-A full-stack web application to register and manage Electricity Board (EB) bill details using Angular, Node.js, and SQL.
+A full-stack web application to register and manage Electricity Board (EB) bill details using React, Node.js, and SQL.
 
 ## 🚀 Features
 - User registration for EB consumers
